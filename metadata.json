@@ -1,0 +1,6 @@
+{
+  "name": "DON BOSCO POIPET",
+  "description": "Don Bosco Poipet School System with technical vocational education, general education, English & Khmer language support, student and teacher management, attendance tracking, grades, and finance.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
